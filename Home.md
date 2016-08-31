@@ -62,11 +62,11 @@ ej:
 Introducimos “1\n2,3” y el resultado = 6
 Introducimos 1,\n” y el resultado no es correcto.
 
-4.Soportando diferentes delimitadores
+4. Soportando diferentes delimitadores
 
  *   Para cambiar un delimitador , el principio de la cadena contendrá una línea separada que
    tiene este aspecto : "// [ delimitador ] \ n [números ... ] ",
-  ej: "// ; \ n 1 ; 2 “ = 3 donde el delimitador es ‘;’
+    ej: "// ; \ n 1 ; 2 “ = 3 donde el delimitador es ‘;’
  *   La primera línea es opcional . todos los escenarios existentes deben ser contemplados
 
 5. Si llamas a la función Add con un numero negativo debe responder con una excepción “Los
@@ -75,12 +75,14 @@ negativo debe presentarlos todos.
 ej:
 “-2,-5” = “Los numeros negativos no son permitidos -2,-5”
 
-6.- Los números mayores de 1000 deben ser ignorados
+6. Los números mayores de 1000 deben ser ignorados
 ej:
 1,1001 = 1
-7.- Los delimitadores pueden ser de cualquier longitud siempre que sigan el siguiente formato
+
+7.  Los delimitadores pueden ser de cualquier longitud siempre que sigan el siguiente formato
 “//[delimiter]\n”
 ej: “//[***]\n1***2***3” = 6
-8 .- Permitir multiples delimitadores siempre que sigan el siguiente formato “//[delim1][delim2]\n”
+
+8. Permitir multiples delimitadores siempre que sigan el siguiente formato “//[delim1][delim2]\n”
 ej: “//[*][%]\n1*2%3” = 6
 Asegurar que los delimitadores multiples pueden aceptar mas de una longitud
