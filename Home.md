@@ -43,8 +43,8 @@ Ejemplo:
 
 
 ***
-Kata String calculator:
 
+[Kata String calculator:](https://github.com/ssotosm/examples/tree/master/StringCalculator)
 
 1.  Crear una calculadora de Strings con un metodo int Add(strings numbers)
    *  El método puede tener 0 , 1 o 2 números , y volverá su suma (para una cadena
