@@ -1,13 +1,12 @@
 Wiki examples:
 
 ***
-
-[Patterns examples in java](https://github.com/ssotosm/examples/tree/master/Patterns)
-* [Facade](https://github.com/ssotosm/examples/tree/master/Patterns/src/facade)
-* [Factory](https://github.com/ssotosm/examples/tree/master/Patterns/src/factory)
-* [Observer example 1](https://github.com/ssotosm/examples/tree/master/Patterns/src/observerone)
-* [Observer example 2](https://github.com/ssotosm/examples/tree/master/Patterns/src/observertwo)
-
+[Patterns examples:](https://github.com/ssotosm/examples/wiki/Patterns)
+This examples are HeadFirst book.
+* Facade
+* Factory
+* Observer 
+* Observer used Observable class
 
 ***
 
