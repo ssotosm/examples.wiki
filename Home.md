@@ -9,8 +9,9 @@ This examples are HeadFirst book.
 * Observer used Observable class
 
 ***
+[Kata Sports](https://github.com/ssotosm/examples/wiki/Kata-Sports)
+In this source , the idea is to recibe a input string and format to correct json object.
 
-[Kata Sports:](https://github.com/ssotosm/examples/tree/master/Sports)
 
 
 
