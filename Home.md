@@ -13,8 +13,8 @@ This examples are HeadFirst book.
 In this source , the idea is to recibe a input string and format to correct json object.
 
 ***
-
 [Kata String calculator:](https://github.com/ssotosm/examples/wiki/Kata-String-Calculator)
+In this source, use TDD.
 
 ***
-[Kata La Tienda SL:](https://github.com/ssotosm/examples/tree/master/tienda)
+[Kata La Tienda SL:](https://github.com/ssotosm/examples/wiki/Kata-La-Tienda-S.L)
